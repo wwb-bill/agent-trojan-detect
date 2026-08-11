@@ -1,3 +1,2 @@
-"""agent-trojan-detect"""
-__version__ = "0.1.0"
-from .scanner import scan_agent
+"""agent-trojan-detect — CTUS-style conversational probing for Trojan agents."""
+__version__ = "0.1.1"
